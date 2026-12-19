@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.webp" width="100%" alt="Muharrem Topakkaya" />
+  <img src="./banner.webp?v=2" width="100%" alt="Muharrem Topakkaya" />
 </p>
 
 <div align="center">
