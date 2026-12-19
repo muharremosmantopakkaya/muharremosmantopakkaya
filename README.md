@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D4FF&width=435&lines=Software+Engineer+%26+MSc+Graduate;Full+Stack+Developer;Finance+%26+Enterprise+Solutions;AI+%26+Machine+Learning+Enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Software+Engineer+%7C+MSc+in+ECE;Full-Stack+%26+Backend+Development;AI-Powered+Enterprise+Solutions;Intelligent+Automation+%26+OCR;Software+Architecture+%26+DevOps;Building+Scalable+SaaS+Platforms" alt="Typing SVG" />
 </div>
 
 <div align="center">
