@@ -1,5 +1,6 @@
-<h1 align="center" style="font-weight:bold;font-size:2.5em;">👨‍💻 Muharrem Osman TOPAKKAYA</h1>
-
+<p align="center">
+  <img src="./banner.webp" width="100%" alt="Muharrem Topakkaya" />
+</p>
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D4FF&width=435&lines=Software+Engineer+%26+MSc+Graduate;Full+Stack+Developer;Finance+%26+Enterprise+Solutions;AI+%26+Machine+Learning+Enthusiast" alt="Typing SVG" />
